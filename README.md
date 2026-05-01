@@ -13,6 +13,16 @@ We prove that:
 - Tonal melodies show lower residual energy than random sequences
 - Hybrid RSA predictors outperform baseline random models
 - Voice-leading energy is minimized under contrary motion
+
+- ## Key Results
+
+| Experiment | Result |
+|----------|--------|
+| Decomposition | Tonal residual < Random (+4.4%) |
+| Drift | Tonal melodies return to tonic more often |
+| Prediction | Hybrid RSA > PT/Fib > Random |
+| Cadence | Semitone → tonic confirmed |
+| Modulation | Fifths maximize overlap |
 - 
 ## Contents
 - rsa_experiments.py : Full experiment suite
